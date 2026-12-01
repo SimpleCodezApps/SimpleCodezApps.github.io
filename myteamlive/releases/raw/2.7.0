@@ -1,0 +1,7 @@
+v2.7.0 Release notes
+  - Replay camera angles: with remote cameras connected, each replay also keeps the cameras that weren't on air. Play any angle on its own, or All to play them back to back
+  - Replay intro card: a full-screen card with both team logos and REPLAY shows before and after each replay (Off, 1s, 2s or 3s in Control Options)
+  - A LIVE pill shows as the broadcast returns from a replay
+  - Stop a replay early: while a replay runs, the play button in the Replay Bar becomes a Stop button
+  - Turn each remote camera on or off on the Go Live Remote Devices step, so a camera you aren't using doesn't show up empty during the broadcast
+  - Help updates
