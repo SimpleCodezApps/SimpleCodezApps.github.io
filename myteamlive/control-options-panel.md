@@ -35,6 +35,7 @@ Adjust settings for displaying controls and graphics on the broadcast such as th
 - **Replay Mode** (Basic / Advanced)
 - **Basic Replay Length** length of replay capture for basic mode
 - **Require Clock Running** no replay captured while clock stopped
+- **Replay Intro** how long the REPLAY card shows before a replay, and the LIVE pill after it
 
 Learn more about [Instant Replay](instant-replay).
 

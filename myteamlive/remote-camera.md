@@ -20,7 +20,7 @@ Configure Remote Cameras in the **Remote Devices** step (step 5) of the Go Live 
 
 1. Enable the **Remote Cameras** toggle.
 2. Choose a network: **WiFi** for range across the venue; **Local** (Bluetooth/peer) when on cellular or WiFi is unreliable.
-3. Under **Camera Connections**, tap **Add Camera** to configure each camera connection with a name. If Remote Cameras is enabled with no connections added, a warning reminds you to add one before continuing.
+3. Under **Camera Connections**, tap **Add Camera** to configure each camera connection with a name. If Remote Cameras is enabled with no connections added, a warning reminds you to add one before continuing. Each connection has a switch: turn off one you aren't using today (say, a spare GoPro) and it won't show as an empty camera during the broadcast. It keeps its name and URL for next time.
 4. Copy or share the camera RTMP URL using the copy or share icon for that camera.
 5. Use the camera connection's RTMP URL with the remote camera device so they can connect. (If the remote camera starts streaming while still on step 5, you will see a preview.)
 6. When the broadcast starts, available remote cameras appear in the camera switcher along the left side of the screen. If the remote camera is streaming, you will see a preview.
