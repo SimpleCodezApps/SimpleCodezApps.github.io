@@ -14,7 +14,7 @@ Adjust scores and sport-specific info.
 - Home and Away steppers adjust scores.
 
 ## Hockey Scorebug
-- **Shots on Goal** steppers track shots.
+- **Shots on Goal** steppers track shots. With the [Quick Control Bar](quick-control-bar) on, its **A** and **H** buttons add a shot in one tap.
 - **Period** selects P1, P2, P3, OT, or SO (shootout).
 - **Game Over** toggle to show score as Final
 

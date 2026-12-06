@@ -28,7 +28,7 @@ Audio uses a wired or Bluetooth headset when connected; otherwise it uses the bu
 The microphone icon shows a muted icon on the stream while audio is muted. Size and position are configurable in the Control Options panel below.
 
 ## Quick Control Bar
-Use the [Quick Control Bar](quick-control-bar) to start and stop the clock and clear penalties without opening the full clock panel.
+Use the [Quick Control Bar](quick-control-bar) to start and stop the clock, clear penalties, and count shots on goal without opening the Clock or Scoreboard panel.
 
 ## Replay Bar
 Use the Replay Bar to mark and play replays. The play icon opens to the list of the last ten saved replays. Learn more about the [Replay Bar](instant-replay).

@@ -13,6 +13,11 @@ Adjust settings for displaying controls and graphics on the broadcast such as th
   <img src="/images/ControlsOptions.png" alt="Quick Control Bar" style="max-width:100%;height:auto;border-radius:12px;">
 </p>
 
+## Buttons
+- **Large Buttons** doubles the size of the buttons on the broadcast screen, for bigger touch targets. Status icons, the live sign and the clock time keep their size.
+
+    With Large Buttons on, the Quick Control Bar puts the clock, the penalty or power play buttons, and the shot buttons in separate rows, and the Advanced replay buttons wrap onto two rows if one row doesn't fit. The zoom reset and preset gear move into the zoom slider panel. The setting is saved on this device.
+
 ## Scorebug
 - **Show Scorebug** shows or hides the scorebug (only in Control Options Panel)
 - **Show Scorebug Immediately** scorebug starts shown (only in Go Live step)

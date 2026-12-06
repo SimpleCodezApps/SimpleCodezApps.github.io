@@ -34,6 +34,15 @@ The Hockey Quick Control Bar has three configurations:
 - **Away PP:** tap to toggle an Away power play on or off.
 - **Home PP:** tap to toggle a Home power play on or off.
 
+### Shots on Goal
+
+When **Show Shots on Goal** is on, a second pill shows **A** and **H** buttons with each team's shot count. In Large Buttons mode it sits below the other hockey controls.
+
+- **Tap** a button to add a shot for that team.
+- **Touch and hold** a button to take a shot back. The button flashes red.
+
+The shot buttons are hidden during a shootout.
+
 ## Soccer
 
 The Soccer Quick Control Bar shows the clock:
@@ -55,6 +64,10 @@ The bar shows two columns separated by a divider:
 - **Home:** green circle to record a score, red circle to record a miss.
 
 Both columns are disabled once a winner is determined. Use the [Scoreboard Panel](scoreboard-panel) to undo entries or reset the shootout.
+
+## Large Buttons
+
+With **Large Buttons** on in the [Control Options Panel](control-options-panel), the bar's buttons are twice the size. For hockey, each group gets its own row: the clock first, then the penalty or power play buttons, then the shot buttons.
 
 ## Remote Control
 
