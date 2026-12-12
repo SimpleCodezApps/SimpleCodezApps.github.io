@@ -53,6 +53,7 @@ exclude:
   - Gemfile.lock
   - AGENTS.md
   - CLAUDE.md
+  - renovate.json
   - vendor
 
 markdown: kramdown
